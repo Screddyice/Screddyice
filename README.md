@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./cover.png" width="100%" alt="Shawn Reddy · Claude-Mem and Implegence">
+  <img src="./cover.png" width="100%" alt="Shawn Reddy in the mountains beside the Claude-Mem and Implegence logos">
 </p>
 
 <h3 align="center">
