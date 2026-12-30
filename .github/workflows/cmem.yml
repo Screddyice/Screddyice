@@ -4,6 +4,11 @@ on:
     # First run at 15:17 UTC. Later runs only retry an unpublished day.
     - cron: "17 15,19,22 * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: Refresh even if today's snapshot is already published
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -23,12 +28,13 @@ jobs:
       checks: read
       statuses: read
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - name: Test data boundaries and publication safeguards
         run: python3 -B -m unittest discover -s scripts
       - name: Refresh and verify the profile
         env:
+          FORCE_REFRESH: ${{ inputs.force || false }}
           GH_TOKEN: ${{ github.token }}
         run: python3 -B scripts/publish.py
