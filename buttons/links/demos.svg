@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="28" viewBox="0 0 218 28" role="img" aria-label="Try Implegence demos">
+  <rect x=".5" y=".5" width="217" height="27" rx="13.5" fill="#c4fada" stroke="#2f6b55"/>
+  <text x="95" y="19" text-anchor="middle" fill="#07251b" font-family="Geist, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="-.3">Try Implegence demos</text>
+  <path transform="translate(183 5) scale(.75)" d="M5 19 19 5M6 5h13v13" stroke="#07251b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

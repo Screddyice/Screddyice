@@ -11,14 +11,14 @@
 <p align="center">
   <a href="https://github.com/thedotmack/claude-mem"><img align="middle" alt="" src="./buttons/count-start.svg"><img align="middle" alt="Claude-Mem stars" src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square&amp;label=Claude-Mem&amp;labelColor=151822&amp;color=b65016"><img align="middle" alt="" src="./buttons/count-end.svg"></a>&nbsp;
   <a href="https://github.com/thedotmack/claude-mem/forks"><img align="middle" alt="" src="./buttons/count-start.svg"><img align="middle" alt="Claude-Mem forks" src="https://img.shields.io/github/forks/thedotmack/claude-mem?style=flat-square&amp;label=Forks&amp;labelColor=151822&amp;color=b65016"><img align="middle" alt="" src="./buttons/count-end.svg"></a>
-  <a href="https://implegence.com/#workflows"><img align="middle" alt="Try Implegence demos" src="./buttons/demos.svg"></a>
+  <a href="https://implegence.com/#workflows"><img align="middle" alt="Try Implegence demos" src="./buttons/links/demos.svg"></a>
 </p>
 
 <p align="center">
-  <a href="https://cmem.ai/"><img alt="CMEM" src="./buttons/cmem.svg"></a>&nbsp;
-  <a href="https://implegence.com/"><img alt="Implegence" src="./buttons/implegence.svg"></a>
-  <a href="https://shawn-reddy.com/"><img alt="Website" src="./buttons/website.svg"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/shawnreddy/"><img alt="LinkedIn" src="./buttons/linkedin.svg"></a>
+  <a href="https://cmem.ai/"><img alt="CMEM" src="./buttons/links/cmem.svg"></a>&nbsp;
+  <a href="https://implegence.com/"><img alt="Implegence" src="./buttons/links/implegence.svg"></a>
+  <a href="https://shawn-reddy.com/"><img alt="Website" src="./buttons/links/website.svg"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/shawnreddy/"><img alt="LinkedIn" src="./buttons/links/linkedin.svg"></a>
 </p>
 
 ### What I’m building
