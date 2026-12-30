@@ -1,0 +1,34 @@
+name: Sync Claude-Mem milestones
+on:
+  schedule:
+    # First run at 15:17 UTC. Later runs only retry an unpublished day.
+    - cron: "17 15,19,22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cmem-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'Screddyice/Screddyice' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pull-requests: write
+      checks: read
+      statuses: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Test data boundaries and publication safeguards
+        run: python3 -B -m unittest discover -s scripts
+      - name: Refresh and verify the profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/publish.py

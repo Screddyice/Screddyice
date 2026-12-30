@@ -97,9 +97,13 @@ def render(text, data):
     period = 'in 2026' if data['through'].startswith('2026-') else 'since January 2026'
     npm = f"{NPM}2026-01-01:{data['through']}/claude-mem"
     prs = f'https://github.com/{REPO}/pulls?q=' + QUERY.replace(':', '%3A').replace(' ', '+')
+    checked = ''
+    if 'checkedAt' in data:
+        instant = datetime.strptime(data['checkedAt'], '%Y-%m-%dT%H:%M:%SZ')
+        checked = f' "Checked {instant:%Y-%m-%d %H:%M:%S} UTC"'
     section = f"""**{data['downloads'] // 100000 / 10:.1f}M+** [npm downloads {period}]({npm}) · **{compact(data['stars'])}**&nbsp;GitHub&nbsp;stars · **{compact(data['forks'])}**&nbsp;forks
 
-Claude-Mem hit **#1 on GitHub Trending** across all languages on **{len(data['topDays'])} separate days**. On {day:%B} {day.day}, {day.year}, [Star History]({RANK}) ranked it **#{data['rank']} worldwide**.
+Claude-Mem hit **#1 on GitHub Trending** across all languages on **{len(data['topDays'])} separate days**. On {day:%B} {day.day}, {day.year}, [Star History]({RANK}{checked}) ranked it **#{data['rank']} worldwide**.
 
 One of my [{data['merged']} merged pull requests]({prs}) lets developers choose which folders get a shared TeamBrain brief."""
     return text.split(BEGIN)[0] + BEGIN + '\n\n' + section + '\n\n' + END + text.split(END)[1]
