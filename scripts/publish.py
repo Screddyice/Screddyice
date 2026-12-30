@@ -2,6 +2,7 @@
 import base64
 from datetime import datetime, timezone
 import json
+import os
 import subprocess
 import time
 
@@ -29,14 +30,19 @@ def content(path, sha):
 def publish():
     base = api('branches/main')['commit']
     sha = base['sha']
-    today = datetime.now(timezone.utc).date()
+    now = datetime.now(timezone.utc)
+    today = now.date()
     old = json.loads(content('cmem.json', sha))
-    if old['asOf'] == str(today):
+    if old['asOf'] == str(today) and os.getenv('GITHUB_EVENT_NAME') != 'workflow_dispatch':
         print('Already updated', today)
         return
     text = content('README.md', sha)
     new = collect(old, today)
+    new['checkedAt'] = now.strftime('%Y-%m-%dT%H:%M:%SZ')
     outputs = files(text, new)
+    if outputs['README.md'] == text:
+        print('Profile is current')
+        return
     require(set(outputs) == {'cmem.json', 'README.md', 'buttons/stars.svg', 'buttons/forks.svg'},
             'Unexpected output')
     branch = f'feat/fe-cmem-{today}-{sha[:8]}'
