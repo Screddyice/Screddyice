@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">
-  <a href="https://cmem.ai/">CMEM</a> team &nbsp;·&nbsp; Founder &amp; CEO of <a href="https://implegence.com/">Implegence</a>
+  <a href="https://cmem.ai/">CMEM</a> team &nbsp;·&nbsp; Founder &amp; CEO of&nbsp;<a href="https://implegence.com/">Implegence</a>
 </h3>
 
 <p align="center">I’m Screddy, a non-technical founder who likes to see how far I can take an idea with AI.</p>
@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://cmem.ai/">CMEM</a> &nbsp;·&nbsp;
-  <a href="https://implegence.com/">Implegence</a> &nbsp;·&nbsp;
-  <a href="https://shawn-reddy.com/">Website</a> &nbsp;·&nbsp;
+  <strong><a href="https://cmem.ai/">CMEM</a> ·
+  <a href="https://implegence.com/">Implegence</a> ·
+  <a href="https://shawn-reddy.com/">Website</a> ·
   <a href="https://www.linkedin.com/in/shawnreddy/">LinkedIn</a></strong>
 </p>
 
