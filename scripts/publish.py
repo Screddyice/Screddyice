@@ -33,7 +33,7 @@ def publish():
     now = datetime.now(timezone.utc)
     today = now.date()
     old = json.loads(content('cmem.json', sha))
-    if old['asOf'] == str(today) and os.getenv('GITHUB_EVENT_NAME') != 'workflow_dispatch':
+    if old['asOf'] == str(today) and os.getenv('FORCE_REFRESH') != 'true':
         print('Already updated', today)
         return
     text = content('README.md', sha)

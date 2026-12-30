@@ -31,7 +31,7 @@ At **[CMEM](https://cmem.ai/)**, I help AI agents remember decisions across sess
 
 ### Claude-Mem milestones
 
-<!-- Updated daily by .github/workflows/cmem.yml from the same cmem.json snapshot as shawn-reddy.com. Edit this section in scripts/cmem.py. -->
+<!-- Shared with shawn-reddy.com via cmem.json. Run .github/workflows/cmem.yml with force to refresh today. Edit the template in scripts/cmem.py. -->
 <!-- cmem:start -->
 
 **2.1M+** [npm downloads in 2026](https://api.npmjs.org/downloads/point/2026-01-01:2026-12-28/claude-mem) · **124K+**&nbsp;GitHub&nbsp;stars · **11K+**&nbsp;forks

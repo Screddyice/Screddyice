@@ -1,4 +1,4 @@
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 import json
 import unittest
 from unittest.mock import patch
@@ -51,6 +51,17 @@ class Publish(unittest.TestCase):
         with patch.object(publish, 'api', self.api), patch.object(publish, 'content', read), \
                 patch.object(publish, 'collect', return_value=self.snapshot):
             publish.publish()
+
+    def test_same_day_retries_skip_unless_forced(self):
+        snapshot = json.dumps(dict(asOf=str(datetime.now(timezone.utc).date())))
+        with patch.object(publish, 'api', self.api), patch.object(publish, 'content', return_value=snapshot), \
+                patch.object(publish, 'collect', side_effect=RuntimeError('collecting')):
+            with patch.dict('os.environ', FORCE_REFRESH='false'):
+                publish.publish()
+            with patch.dict('os.environ', FORCE_REFRESH='true'):
+                with self.assertRaisesRegex(RuntimeError, 'collecting'):
+                    publish.publish()
+        self.assertTrue(all(method == 'GET' for _, method in self.calls))
 
     def test_refresh(self):
         self.run_job()
