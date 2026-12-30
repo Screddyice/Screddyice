@@ -2,7 +2,12 @@
   <img src="./cover.png" width="100%" alt="Shawn Reddy in the mountains beside the Claude-Mem and Implegence logos">
 </p>
 
-<h3 align="center">CMEM team &nbsp;·&nbsp; Founder &amp; CEO of Implegence</h3>
+<h3 align="center">CMEM team<br>
+  <a href="https://github.com/thedotmack/claude-mem"><img align="middle" alt="" src="./buttons/count-start.svg"><img align="middle" alt="Claude-Mem stars" src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square&amp;label=Claude-Mem&amp;labelColor=151822&amp;color=b65016"><img align="middle" alt="" src="./buttons/count-end.svg"></a>&nbsp;
+  <a href="https://github.com/thedotmack/claude-mem/forks"><img align="middle" alt="" src="./buttons/count-start.svg"><img align="middle" alt="Claude-Mem forks" src="https://img.shields.io/github/forks/thedotmack/claude-mem?style=flat-square&amp;label=Forks&amp;labelColor=151822&amp;color=b65016"><img align="middle" alt="" src="./buttons/count-end.svg"></a>
+</h3>
+
+<h3 align="center">Founder &amp; CEO of Implegence</h3>
 
 <p align="center">I’m Screddy, a non-technical founder who likes to see how far I can take an idea with AI.</p>
 
@@ -28,11 +33,6 @@ At **[CMEM](https://cmem.ai/)**, I help AI agents remember decisions across sess
 - **[Editor CLI](https://github.com/Screddyice/editor-cli)** — A command-line video editor that uses Gemini and Final Cut Pro.
 - **[HyperCrawl 10x](https://github.com/ajsai47/hypercrawl-10x)** — Open-source web reading, structured data extraction, and safe browser actions for AI agents.
 - **[LLM Jury](https://github.com/Screddyice/llm-jury)** — Tests code from multiple AI models in an isolated container and returns solutions that pass.
-
-<p align="center">
-  <a href="https://github.com/thedotmack/claude-mem"><img align="middle" alt="" src="./buttons/count-start.svg"><img align="middle" alt="Claude-Mem stars" src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square&amp;label=Claude-Mem&amp;labelColor=151822&amp;color=b65016"><img align="middle" alt="" src="./buttons/count-end.svg"></a>&nbsp;
-  <a href="https://github.com/thedotmack/claude-mem/forks"><img align="middle" alt="" src="./buttons/count-start.svg"><img align="middle" alt="Claude-Mem forks" src="https://img.shields.io/github/forks/thedotmack/claude-mem?style=flat-square&amp;label=Forks&amp;labelColor=151822&amp;color=b65016"><img align="middle" alt="" src="./buttons/count-end.svg"></a>
-</p>
 
 <p align="center">
   <a href="https://www.star-history.com/#thedotmack/claude-mem&amp;Date">
