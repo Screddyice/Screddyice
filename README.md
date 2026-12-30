@@ -7,7 +7,10 @@
   <a href="https://github.com/thedotmack/claude-mem/forks"><img align="middle" alt="" src="./buttons/count-start.svg"><img align="middle" alt="Claude-Mem forks" src="https://img.shields.io/github/forks/thedotmack/claude-mem?style=flat-square&amp;label=Forks&amp;labelColor=151822&amp;color=b65016"><img align="middle" alt="" src="./buttons/count-end.svg"></a>
 </h3>
 
-<h3 align="center">Founder &amp; CEO of Implegence</h3>
+<h3 align="center">Founder &amp; CEO of Implegence<br>
+  <a href="https://implegence.com/#workflows"><img align="middle" alt="Try Implegence demos" src="./buttons/try-demos.svg"></a>&nbsp;
+  <a href="https://implegence.com/work.html"><img align="middle" alt="Case studies" src="./buttons/case-studies.svg"></a>
+</h3>
 
 <p align="center">I’m Screddy, a non-technical founder who likes to see how far I can take an idea with AI.</p>
 
