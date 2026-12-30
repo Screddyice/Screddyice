@@ -29,6 +29,14 @@ At **[CMEM](https://cmem.ai/)**, I help AI agents remember decisions across sess
 | [Choose which folders get team context](https://github.com/thedotmack/claude-mem/pull/7756) | [Draft a customer support reply](https://implegence.com/support.html) |
 | [Prioritize corrected numbers in search](https://github.com/thedotmack/claude-mem/pull/8235) | [Route a sales lead to the right team](https://implegence.com/leads.html) |
 
+### Claude-Mem milestones
+
+**2.1M+** [npm downloads in 2026](https://api.npmjs.org/downloads/point/2026-01-01:2026-12-28/claude-mem) · **124K+**&nbsp;GitHub&nbsp;stars · **11K+**&nbsp;forks
+
+Claude-Mem hit **#1 on GitHub Trending** across all languages on **11 separate days**. On December 29, 2026, [Star History](https://www.star-history.com/thedotmack/claude-mem) ranked it **#108 worldwide**.
+
+One of my [17 merged pull requests](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+is%3Amerged+author%3AScreddyice) lets developers choose which folders get a shared TeamBrain brief.
+
 ### More of my open-source work
 
 - **[Screddy IDE](https://github.com/Screddyice/screddys-ide)** — My macOS development environment, built on T3 Code.
