@@ -37,6 +37,7 @@ At **[CMEM](https://github.com/thedotmack/claude-mem)**, I help AI agents rememb
 - **[Smart Agents](https://github.com/Screddyice/smart-agents)** — A way for coding agents to reuse lessons from past work.
 - **[Editor CLI](https://github.com/Screddyice/editor-cli)** — A command-line video editor that uses Gemini and Final Cut Pro.
 - **[HyperCrawl 10x](https://github.com/ajsai47/hypercrawl-10x)** — Open-source web reading, structured data extraction, and safe browser actions for AI agents.
+- **[LLM Jury](https://github.com/Screddyice/llm-jury)** — Tests code from multiple AI models in an isolated container and returns solutions that pass.
 
 <p align="center">
   <a href="https://www.star-history.com/#thedotmack/claude-mem&amp;Date">
