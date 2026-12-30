@@ -9,9 +9,9 @@
 <p align="center">I’m Screddy, a non-technical founder who likes to see how far I can take an idea with AI.</p>
 
 <p align="center">
-  <a href="https://github.com/thedotmack/claude-mem"><img alt="Claude-Mem stars" width="165" src="https://badges.ws/github/stars/thedotmack/claude-mem?label=Claude-Mem&amp;labelColor=102a23&amp;style=flat-square&amp;radius=12"></a>&nbsp;
-  <a href="https://github.com/thedotmack/claude-mem/forks"><img alt="Claude-Mem forks" width="98" src="https://badges.ws/github/forks/thedotmack/claude-mem?label=Forks&amp;labelColor=102a23&amp;style=flat-square&amp;radius=12"></a>&nbsp;
-  <a href="https://implegence.com/#workflows"><img alt="Try Implegence demos" src="./buttons/demos.svg"></a>
+  <a href="https://github.com/thedotmack/claude-mem"><img align="middle" alt="" src="./buttons/count-start.svg"><img align="middle" alt="Claude-Mem stars" src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square&amp;label=Claude-Mem&amp;labelColor=151822&amp;color=b65016"><img align="middle" alt="" src="./buttons/count-end.svg"></a>&nbsp;
+  <a href="https://github.com/thedotmack/claude-mem/forks"><img align="middle" alt="" src="./buttons/count-start.svg"><img align="middle" alt="Claude-Mem forks" src="https://img.shields.io/github/forks/thedotmack/claude-mem?style=flat-square&amp;label=Forks&amp;labelColor=151822&amp;color=b65016"><img align="middle" alt="" src="./buttons/count-end.svg"></a>
+  <a href="https://implegence.com/#workflows"><img align="middle" alt="Try Implegence demos" src="./buttons/demos.svg"></a>
 </p>
 
 <p align="center">
