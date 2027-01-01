@@ -34,11 +34,11 @@ At **[CMEM](https://cmem.ai/)**, I help AI agents remember decisions across sess
 <!-- Shared with shawn-reddy.com via cmem.json. Run .github/workflows/cmem.yml with force to refresh today. Edit the template in scripts/cmem.py. -->
 <!-- cmem:start -->
 
-**2.1M+** [npm downloads in 2026](https://api.npmjs.org/downloads/point/2026-01-01:2026-12-29/claude-mem) · **124K+**&nbsp;GitHub&nbsp;stars · **11K+**&nbsp;forks
+**2.2M+** [npm downloads in 2026](https://api.npmjs.org/downloads/point/2026-01-01:2026-12-30/claude-mem) · **124K+**&nbsp;GitHub&nbsp;stars · **11K+**&nbsp;forks
 
-Claude-Mem hit **#1 on GitHub Trending** across all languages on **11 separate days**. On December 31, 2026, [Star History](https://www.star-history.com/thedotmack/claude-mem "Checked 2026-12-31 02:42:21 UTC") ranked it **#106 worldwide**.
+Claude-Mem hit **#1 on GitHub Trending** across all languages on **11 separate days**. On January 1, 2027, [Star History](https://www.star-history.com/thedotmack/claude-mem "Checked 2027-01-01 02:44:16 UTC") ranked it **#105 worldwide**.
 
-One of my [27 merged pull requests](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+is%3Amerged+author%3AScreddyice) lets developers choose which folders get a shared TeamBrain brief.
+One of my [28 merged pull requests](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+is%3Amerged+author%3AScreddyice) lets developers choose which folders get a shared TeamBrain brief.
 
 <!-- cmem:end -->
 
